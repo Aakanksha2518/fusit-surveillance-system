@@ -1,0 +1,18 @@
+{
+  "name": "fusit-desktop",
+  "version": "1.0.0",
+  "description": "FusIT Desktop Application",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "NODE_ENV=development electron ."
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "form-data": "^4.0.0",
+    "ws": "^8.14.0"
+  },
+  "devDependencies": {
+    "electron": "^39.1.1"
+  }
+}

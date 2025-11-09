@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Docker
+*.log
+
+# Environment
+.env
+*.env
+
+# Models (too large for git)
+models/*.pth
+models/*.pt
+models/*.h5
+
+# Data
+uploads/*
+!uploads/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
